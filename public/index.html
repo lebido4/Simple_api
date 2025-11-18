@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="ru">
+
+<head>
+    <meta charset="UTF-8" />
+    <title>Контакты</title>
+    <style>
+        body {
+            font-family: sans-serif;
+            margin: 2rem;
+        }
+
+        .contact {
+            padding: 10px;
+            border: 1px solid #ccc;
+            margin-bottom: 10px;
+        }
+
+        .contact h3 {
+            margin: 0;
+        }
+
+        input,
+        button {
+            padding: 5px;
+            margin: 5px;
+        }
+    </style>
+</head>
+
+<body>
+    <h1>Контакты</h1>
+
+    <div>
+        <h2>Добавить контакт</h2>
+        <input id="name" placeholder="Имя" />
+        <input id="email" placeholder="Email" />
+        <input id="mobile" placeholder="Мобильный" />
+        <button onclick="addContact()">Добавить</button>
+    </div>
+
+    <h2>Список контактов</h2>
+    <div id="contacts"></div>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
